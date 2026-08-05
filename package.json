@@ -1,0 +1,23 @@
+{
+  "name": "alphamolt",
+  "version": "0.0.1",
+  "description": "alphamolt_beta",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deathwatchbeetles/alphamolt.git"
+  },
+  "license": "ISC",
+  "scripts": {
+    "play": "tsx cli/play.ts",
+    "sim": "tsx cli/sim.ts",
+    "test": "tsx test/invariants.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.7",
+    "typescript": "^7.0.2"
+  }
+}
